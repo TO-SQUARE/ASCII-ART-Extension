@@ -25,3 +25,6 @@ Keyboard shortcuts:
 - `Escape`: clear the input and result.
 
 The pin button opens the popup in a separate browser window that remains visible while you use other tabs. It uses in-memory state only and does not store personal data.
+
+<img width="2000" height="2000" alt="icon" src="https://github.com/user-attachments/assets/4c348fa3-9843-4333-b82e-71cb94c3407d" />
+<img width="535" height="556" alt="ASCII-ART1" src="https://github.com/user-attachments/assets/22e38213-d78a-4ac3-b2c4-2ba13bc95fed" />
