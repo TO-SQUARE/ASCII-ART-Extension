@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ASCII ART</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <div>
+          <p class="eyebrow">ASCII ART</p>
+          <h1 id="appTitle">Text Converter</h1>
+        </div>
+        <button id="pinButton" class="icon-button pin-button" type="button" title="Pin window" aria-label="Pin window" aria-pressed="false">📌</button>
+        <button id="clearButton" class="icon-button" type="button" title="Clear">×</button>
+      </header>
+
+      <label id="fontLabel" for="fontSelect">Font style</label>
+      <select id="fontSelect" aria-label="Font style">
+        <option value="3-D">3-D</option>
+      </select>
+
+      <label id="textLabel" for="textInput">Text</label>
+      <textarea id="textInput" rows="3" maxlength="100" dir="auto" spellcheck="false" autocomplete="off" placeholder="Type here"></textarea>
+
+      <div class="actions">
+        <button id="copyButton" class="secondary" type="button" disabled>Copy</button>
+      </div>
+
+      <label id="outputLabel" for="output">Result</label>
+      <div class="result-resize-wrap">
+        <pre id="output" dir="ltr" aria-live="polite" tabindex="0"></pre>
+      </div>
+      <p id="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
